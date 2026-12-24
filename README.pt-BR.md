@@ -9,8 +9,8 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-15-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Fastify](https://img.shields.io/badge/Fastify-5-000000?style=for-the-badge&logo=fastify&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-6-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-7-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-BullMQ-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
 [🌐 Plataforma em Produção](https://itafooddelivery.com.br) • [🇺🇸 English](README.md)
@@ -38,8 +38,8 @@ flowchart LR
   K["Painel Lojista & KDS\n(/admin)"] <-->|"WebSocket"| WS["Socket.io Server"]
   D["PWA do Entregador\n(GPS + Scanner QR)"] <-->|"Telemetria Throttled"| WS
   WS --> API
-  API --> PG[("PostgreSQL 16\n(Prisma ORM)")]
-  API --> RD[("Redis\n(Cache GPS + Filas)")]
+  API --> PG[("PostgreSQL 18\n(Neon sa-east-1 + Prisma 7)")]
+  API --> RD[("Redis\n(Upstash sa-east-1)")]
   API --> BQ["BullMQ Workers\n(Expiração Pix)"]
   API <-->|"Webhook HMAC"| PIX["Gateway Pix"]
   C -->|"Mapas e Rotas"| OSM["Leaflet + OpenStreetMap + OSRM"]
@@ -73,8 +73,9 @@ flowchart LR
 ## 🛠️ Stack
 
 - **Frontend:** Next.js 15, React 19, TypeScript, Tailwind CSS, shadcn/ui, Zustand, Leaflet + OSRM
-- **Backend:** Fastify 5, Prisma 6, PostgreSQL 16, Redis, BullMQ, Socket.io, Zod
-- **Arquitetura:** Monorepo Turborepo (`pnpm` workspaces), isolamento multi-tenant via JWT, webhooks HMAC, PWA
+- **Backend:** Fastify 5, Prisma 7, PostgreSQL 18 (Neon `sa-east-1`), Redis (Upstash `sa-east-1`), BullMQ, Socket.io, Zod
+- **Cloud & Observabilidade:** Vercel (`gru1`), Render, Cloudflare R2, Sentry
+- **Arquitetura:** Monorepo Turborepo (`@itafood/*`, `pnpm` workspaces), isolamento multi-tenant via JWT, webhooks HMAC, PWA
 - **Apps Nativos (privados):** Android (Kotlin + Jetpack Compose) & iOS (Swift + SwiftUI)
 
 ---
