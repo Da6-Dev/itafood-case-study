@@ -1,0 +1,4 @@
+{
+    "pt":  "Estudo de caso de arquitetura do ItaFood — SaaS multi-tenant de delivery com Next.js 15, Fastify, Prisma, Redis, BullMQ, Socket.io, GPS e Pix.",
+    "en":  "Architecture case study for ItaFood — a multi-tenant delivery SaaS built with Next.js 15, Fastify, Prisma, Redis, BullMQ, Socket.io, GPS, and Pix."
+}
