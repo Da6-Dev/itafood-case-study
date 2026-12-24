@@ -73,7 +73,7 @@ flowchart LR
 ## 📦 Monorepo Structure
 
 ```text
-delivery-saas-platform/
+itafood-platform/
 ├── apps/
 │   ├── web/        # Next.js 15 (App Router, React 19, Tailwind CSS, shadcn/ui, Zustand)
 │   └── api/        # Fastify 5, Prisma 6, Socket.io, BullMQ, Redis
